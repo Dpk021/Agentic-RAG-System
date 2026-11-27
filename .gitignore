@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project-specific ----
+# Secrets (API keys)
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Local runtime data
+data/audit.db
+uploads/
+
+# Local files
+.DS_Store
+data/audit.db
